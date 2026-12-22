@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "where-did-it-go"
+version = "0.1.0"
+description = "Local-first MCP server that finds your files by what they contain"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=2.3,<3",
+    "pypdf>=4.0",
+    "python-docx>=1.1",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+where-did-it-go = "where_did_it_go.server:main"
+
+[tool.setuptools.packages.find]
+include = ["where_did_it_go*"]
+
+[tool.setuptools.package-data]
+where_did_it_go = ["database/schema.sql"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

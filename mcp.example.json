@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "where-did-it-go": {
+      "command": "C:\\PATH\\TO\\where-did-it-go\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\PATH\\TO\\where-did-it-go\\server.py"],
+      "env": {
+        "WDIG_ALLOWED_ROOTS": "C:\\Users\\YOUR_NAME\\Documents;C:\\Users\\YOUR_NAME\\Downloads"
+      }
+    }
+  }
+}
